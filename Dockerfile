@@ -1,3 +1,4 @@
+# pq-bot comment smoke test
 # The real sandbox boundary.
 #
 # read_file is confined to the workspace; run_command cannot be, because
